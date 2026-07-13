@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>NSAlarmKitUsageDescription</key>
+	<string>HWClock 需要使用系统闹钟能力，以便在设定时间自动响铃（可在静音与专注模式下提醒）。</string>
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>HWClock 需要访问相册，以便为闹钟响铃页设置自定义背景图。</string>
+</dict>
+</plist>
